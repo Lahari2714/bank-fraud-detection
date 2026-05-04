@@ -1,0 +1,9 @@
+streamlit
+scikit-learn
+xgboost
+numpy
+pandas
+shap
+fastapi
+uvicorn
+python-multipart
